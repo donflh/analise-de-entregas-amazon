@@ -54,7 +54,13 @@ A estratégia adotada seguiu uma abordagem estruturada de análise de dados:
 
 # 5. Insights da Análise
 A análise dos dados permitiu identificar padrões relevantes, como:
-- O tempo médio de entrega é de 125 min (2h) com desvio-padrão de 52 min (2h). A entrega mais rápida aconteceu em 10 min e a mais lenta em 270 min (4,5h).
+- O tempo médio de entrega é de 123,3 min (2h) com desvio-padrão de 51,5 min (2h). A entrega mais rápida aconteceu em 10 min e a mais lenta em 270 min (4,5h).
+
+ 
+<p align="center">
+<img src="img/img-00.png" width="45%" />
+</p>
+
 - A área “Semi-Urban” é a única área que apresenta mais atrasos do que entregas sem atraso.
 
 <p align="center">
